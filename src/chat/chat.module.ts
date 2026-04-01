@@ -5,11 +5,11 @@ import { ChatService } from './chat.service';
 import { Message, MessageSchema } from './schemas/message.schema';
 
 @Module({
-    imports: [
-        // Register the Message model so it can be injected into the service
-        MongooseModule.forFeature([{ name: Message.name, schema: MessageSchema }]),
-    ],
-    controllers: [ChatController],
-    providers: [ChatService],
+  imports: [
+    // Register the Message model so it can be injected into the service
+    MongooseModule.forFeature([{ name: Message.name, schema: MessageSchema }]),
+  ],
+  controllers: [ChatController],
+  providers: [ChatService],
 })
-export class ChatModule { }
+export class ChatModule {}
